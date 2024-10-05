@@ -3,8 +3,6 @@ Home [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
 
 Commands [[ENG|ENG-Commands]] [[GER|GER-Commands]]
 
-Yamls (plugin.yml etc.)
-* Config.yml [[ENG|ENG-Config]] [[GER|GER-Config]]
-* Guis [[ENG|ENG-Guis]] [[GER|GER-Guis]]
+Permission [[ENG|ENG-Permission]] [[GER|GER-Permission]]
 
-Permission [[ENG|ENG-Permission]] [[GER|GER-Permission]]<br>
+Storage [[ENG|ENG-Storage]] [[GER|GER-Storage]]
