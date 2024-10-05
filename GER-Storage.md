@@ -1,0 +1,18 @@
+Die Lager in VSS können einiges. Das meiste ist in den Guis selbst dargestellt. Es wäre daher von Vorteil, sich als Admin damit zu beschäftigen, indem man als solcher ein Lager erstellt, herumprobiert und sich ALLES gut durchliest!
+
+# Installation
+Aber davor ist interressant zu wissen, wie man dieses System für die Spieler nun aufsetzten kann.<br>
+Nachdem man das Plugin auf den Wunschserver draufgepackt hat, sowie diesen neugestartet hat, kann man nun in die config.yml gehen und die MySQL einstellen. Achtung! Das Plugin funktioniert nur mit einem [InterfaceHub](https://www.spigotmc.org/resources/interfacehub.101648/) Wirtschaftsplugin. Bspw. [AdvancedEconomyPlus](https://www.spigotmc.org/resources/advanced-economy-plus.79828/). Oder einem Vault basierenden Economyplugin. IFH wird weiterhin aber benötigt.<br>
+Nun nachdem alles in der config.yml zu eurer Zufriedenheit eingestellt wurde, restartet ihr nocheinmals.<br>
+Der Server ist nun fertig für die Einstellungen.<br>
+Nun lest ihr euch in der commands.yml die Befehle durch und nehmt euch die Permission heraus oder setzt diese alle auf eure gewünschte Permission. Diese vergebt ihr dann den Spielern/Teamler wie Ihr sie braucht. Danach seht ihr euch oben in der commands.yml an die Bypass und CountPermission an.<br>
+Diese definieren bspw. wievielLager ein Spieler erstellen darf. Oder seht [[hier|GER-Permission]].<br>
+Nach den Count-/Bypasspermission kann man nun Ingame seine Lager erstellen. Dabei nehmt Ihr eurer Schild der Wahl und platziert es. Nun gebt Ihr in die oberste Zeile das ein was Ihr in die config.yml eingetragen habt(Standartgemäß ist das [VssStorage].<br>
+Das Lager ist nun errichtet aber noch nicht bereit. Denn er verlangt nach einem Item, welches dieser Shop anbieten soll. Dazu klickt ihr auf das Item in euerer Hand und drückt darauf. Der Shop ist nun mit einem Item belegt.<br>
+
+# Items in das Lager einfüllen oder Lager leeren
+Um Items hinzugeben, so könnt ihr mit dem Item des Lagers in der Hand, Rechtsklick auf das Schild setzt die Anzahl an Items ins Lager, welche per Output definiert wurde. Mit Shift-Rechtsklick das gleiche nur halt bei Shift-Output.
+Um Items aus dem Lager zu holen, wird das ganze mit einer leeren Hand und Linksklick bzw. Shift-Linksklick gemacht. Die herausgegebene Menge wird über den ItemInput bzw. Shift-Input geregelt.
+
+# ItemHologram
+Sobald Ihr das ItemHologram als Lagerverwalter eingestellt habt, kann nun jeder Spieler mit einem Linksklick auf euren Lager ein Hologram erzeugen, was ein paar Sekunden stehen bleibt. (Als Lagerverwalter müsst Ihr auf euren eigenes Lager ein Item in die Hand nehmen, was verschieden vom LagerItem ist und dann Linksklick machen).
